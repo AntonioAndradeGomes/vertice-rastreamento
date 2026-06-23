@@ -1,0 +1,25 @@
+{
+  "name": "@vertice-rastreamento/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@better-auth/expo": "catalog:",
+    "@vertice-rastreamento/db": "workspace:*",
+    "@vertice-rastreamento/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@vertice-rastreamento/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

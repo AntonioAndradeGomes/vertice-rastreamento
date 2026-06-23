@@ -1,0 +1,3 @@
+{
+  "extends": "@vertice-rastreamento/config/tsconfig.base.json"
+}
